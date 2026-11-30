@@ -1,4 +1,4 @@
-project_id,month,pv,ev,ac,cost_unit
+project_id,month,pv_usd,ev_usd,ac_usd,cost_unit
 P001,1,36900.0,31000.0,28600.0,$
 P001,2,138800.0,110100.0,105200.0,$
 P001,3,292800.0,235300.0,216100.0,$
